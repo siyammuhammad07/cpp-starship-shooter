@@ -1,0 +1,5 @@
+*.o
+Project
+Project.exe
+*.dSYM/
+.DS_Store
